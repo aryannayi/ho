@@ -1,0 +1,4 @@
+[
+  { "id": "d1", "name": "Dr. Alice", "specialization": "Cardiology", "availability": "Mon-Fri" },
+  { "id": "d2", "name": "Dr. Bob", "specialization": "Neurology", "availability": "Tue-Sat" }
+]

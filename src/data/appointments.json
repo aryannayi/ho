@@ -1,0 +1,4 @@
+[
+  { "id": "a1", "patientId": "p1", "doctorId": "d1", "date": "2025-09-20T10:00", "status": "Booked" },
+  { "id": "a2", "patientId": "p2", "doctorId": "d2", "date": "2025-09-21T11:30", "status": "Booked" }
+]

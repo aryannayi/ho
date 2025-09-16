@@ -1,0 +1,4 @@
+[
+  { "id": "n1", "message": "Appointment with Dr. Alice at 10:00", "date": "2025-09-20", "severity": "info" },
+  { "id": "n2", "message": "Low stock: Paracetamol", "date": "2025-09-18", "severity": "warning" }
+]

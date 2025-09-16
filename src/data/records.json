@@ -1,0 +1,4 @@
+[
+  { "id": "r1", "patientId": "p1", "type": "Prescription", "title": "Antibiotics", "date": "2025-09-01" },
+  { "id": "r2", "patientId": "p2", "type": "Test", "title": "Blood Test", "date": "2025-09-05" }
+]

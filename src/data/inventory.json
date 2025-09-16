@@ -1,0 +1,4 @@
+[
+  { "id": "i1", "name": "Paracetamol", "type": "Medicine", "stock": 120 },
+  { "id": "i2", "name": "Syringe", "type": "Equipment", "stock": 500 }
+]

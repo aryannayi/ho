@@ -1,0 +1,4 @@
+[
+  { "id": "inv1", "patientId": "p1", "amount": 1500, "date": "2025-09-10", "status": "Paid" },
+  { "id": "inv2", "patientId": "p2", "amount": 2200, "date": "2025-09-12", "status": "Unpaid" }
+]

@@ -1,0 +1,4 @@
+[
+  { "id": "p1", "name": "John Doe", "age": 34, "gender": "Male", "phone": "9876543210", "condition": "Flu" },
+  { "id": "p2", "name": "Jane Smith", "age": 41, "gender": "Female", "phone": "9123456780", "condition": "Diabetes" }
+]
